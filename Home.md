@@ -1,6 +1,6 @@
 Welcome to the GirlBook wiki!
 
-Key Route System
+# Key Route System
 
 Thornfield Hall
 
