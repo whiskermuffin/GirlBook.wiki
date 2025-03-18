@@ -7,3 +7,5 @@ Thornfield Hall
 Fielding Library
 
 Historic Thornfield Gardens
+
+Rosa rubiginosa
