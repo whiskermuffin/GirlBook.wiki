@@ -4,7 +4,7 @@ general intro to book and characters? but also info about this alternate history
 
 # Key Route System
 
-Thornfield Hall
+[ThornField Hall](https://github.com/whiskermuffin/GirlBook/wiki/ThornField-Hall)
 
 Fielding Library
 
