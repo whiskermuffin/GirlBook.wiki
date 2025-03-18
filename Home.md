@@ -1,5 +1,7 @@
 Welcome to the GirlBook wiki!
 
+general intro to book and characters? but also info about this alternate history. Im going o have to start drawing maps and stuff. 
+
 # Key Route System
 
 Thornfield Hall
