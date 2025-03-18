@@ -2,7 +2,7 @@
 Thornfield Hall is a selective girls' boarding school located in the hills of Oakland, California. Founded in 1894, it is known for its distinctive architecture, rigorous academic program, and prestigious arts curriculum. Despite its impressive alumnae network, the school maintains a deliberately low profile in educational circles.
 
 **History**
-Thornfield Hall was designed and built by eccentric architect Francis Rochester following the death of his fiancée, botanical illustrator Jane Eyre. Rochester planted hundreds of Rosa rubiginosa (sweetbriar rose) throughout the property in her memory, as these had been her favorite specimens to illustrate. The distinctive rose motif appears throughout the building's original Gothic Revival architecture.
+Thornfield Hall was designed and built by eccentric architect Francis Rochester following the death of his fiancée, botanical illustrator and garden designer Jane Eyre. Rochester planted hundreds of Rosa rubiginosa (sweetbriar rose) throughout the property in her memory, as these had been her favorite specimens to illustrate. The distinctive rose motif appears throughout the building's original Gothic Revival architecture.
 Initially established as a "school for exceptional young women," Thornfield's early curriculum focused heavily on the arts and sciences at a time when women's education typically emphasized domestic skills. Historical records indicate that several early graduates went on to join suffragette movements or pursue unconventional careers in male-dominated fields.
 
 **Architecture**
