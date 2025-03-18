@@ -13,3 +13,5 @@ Historic Thornfield Gardens
 Rosa rubiginosa
 
 Eglantine Rose Jewel Theft
+
+The Magnificent Egg Diner
