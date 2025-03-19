@@ -2,7 +2,10 @@ Welcome to the GirlBook wiki!
 
 general intro to book and characters? but also info about this alternate history. Im going o have to start drawing maps and stuff. 
 
-# Key Route System
+
+Alternate History of Oakland and the Bay Area
+
+[Key Route System](https://github.com/whiskermuffin/GirlBook/wiki/KeyRoute)
 
 [ThornField Hall](https://github.com/whiskermuffin/GirlBook/wiki/ThornField-Hall)
 
