@@ -61,4 +61,3 @@ Ann Fielding (1876-1943) - Railroad heiress and founder of the Fielding Library
 In 1943, a mysterious fire destroyed the east wing of the school, including the priceless Fielding Library collection. Rumors persist about valuable artifacts lost in the blaze, and some accounts mention unusual phenomena reported by firefighters at the scene.
 In 1976, headmistress Bertha Mason was removed from her position following undisclosed incidents involving student safety.
 More recently, in 2022, the upper floors of the building briefly closed for "renovations" following reports of unusual occurrences in the bell tower. School officials have declined to comment on speculation about paranormal activity on the premises.
-More recently, in 2022, the upper floors of the building briefly closed for "renovations" following reports of unusual occurrences in the bell tower. School officials have declined to comment on speculation about paranormal activity on the premises.
