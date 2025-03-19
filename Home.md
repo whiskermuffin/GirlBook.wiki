@@ -9,7 +9,7 @@ Alternate History of Oakland and the Bay Area
 
 Bay Area Rapid Transit
 
-[ThornField Hall](https://github.com/whiskermuffin/GirlBook/wiki/ThornField-Hall)
+[Thornfield Hall](https://github.com/whiskermuffin/GirlBook/wiki/ThornField-Hall)
 
 Fielding Library
 
