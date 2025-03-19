@@ -1,3 +1,4 @@
+Based on this [building](https://en.wikipedia.org/wiki/The_Bellevue-Staten).
 
 Thornfield Hall is a selective girls' boarding school located in the hills of Oakland, California. Founded in 1894, it is known for its distinctive architecture, rigorous academic program, and prestigious arts curriculum. Despite its impressive alumnae network, the school maintains a deliberately low profile in educational circles.
 
